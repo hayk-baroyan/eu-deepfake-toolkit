@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+.vs/
+appsettings.Development.json
+Uploads/
+uploads/
+Properties/launchSettings.json
+c2patool.exe
+*.exe
+!ffmpeg.exe
